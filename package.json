@@ -1,0 +1,24 @@
+{
+  "name": "almostafa-security-systems",
+  "version": "1.0.0",
+  "description": "Professional website for Al Mostafa Security Systems",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "security",
+    "surveillance",
+    "cctv",
+    "networks",
+    "access-control"
+  ],
+  "author": "Mostafa Ashour",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mostafa-Ashour107/AlMostafa-Security.git"
+  },
+  "homepage": "https://github.com/Mostafa-Ashour107/AlMostafa-Security#readme"
+}
